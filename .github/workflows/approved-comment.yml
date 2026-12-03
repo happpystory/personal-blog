@@ -74,9 +74,13 @@ jobs:
 
             // 4. Post the comment
             const body =
-              `Hello @${issue.user.login}, thank you for your contribution. ` +
-              `The estimated timeframe for ${priority.name} priority issues is ${priority.timeframe}.\n\n` +
-              MARKER;
+            `Hello @${issue.user.login}, thank you for your contribution! 🙏\n\n` +
+            `Your issue has been approved and marked as **${priority.name} priority**. ` +
+            `The estimated timeframe for ${priority.name} priority issues is **${priority.timeframe}**. ` +
+            `Please note that this is an estimate and not a guarantee, as timelines can shift depending on complexity and team capacity.\n\n` +
+            `We'll keep you updated here on any progress. If you'd like to help speed things up, you're welcome to open a pull request. ` +
+            `Our [Contributing Guidelines](https://github.com/Infineon/infineon-design-system-stencil/blob/master/CONTRIBUTING.md) explain how to get started.\n\n` +
+            MARKER;
 
             await github.rest.issues.createComment({
               owner,
