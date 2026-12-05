@@ -3,9 +3,9 @@ export const projects = [
     id: "infineon",
     featured: true,
     title: {
-      en: "infineon.com UI components",
-      jp: "infineon.com のUIコンポーネント",
-      zh: "infineon.com 的 UI 组件",
+      en: "infineon.com",
+      jp: "infineon.com",
+      zh: "infineon.com",
     },
     description: {
       en: "I built UI components for the Digital Design System that powers infineon.com and hundreds of internal and external applications.",
