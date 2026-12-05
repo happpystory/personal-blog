@@ -55,7 +55,6 @@ const LanguageSwitcher = () => {
         aria-label={`Language: ${current.name}`}
       >
         <img src={current.flag} alt="" />
-        <span className={styles.arrow}>▾</span>
       </button>
 
       {open && (
