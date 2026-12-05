@@ -4,6 +4,7 @@ import { projects } from "../../data/projects";
 
 const Projects = () => {
   const { t, i18n } = useTranslation();
+  const lang = i18n.language;
 
   return (
     <div className={styles.container}>
@@ -16,8 +17,8 @@ const Projects = () => {
             {project.featured && (
               <span className={styles.badge}>{t("projectsPage.featured")}</span>
             )}
-            <h2>{project.title[i18n.language]}</h2>
-            <p>{project.description[i18n.language]}</p>
+            <h2>{project.title[lang] ?? project.title.en}</h2>
+            <p>{project.description[lang] ?? project.description.en}</p>
 
             <ul className={styles.tags}>
               {project.tech.map((item) => (

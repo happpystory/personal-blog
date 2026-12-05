@@ -43,8 +43,7 @@
   transition: color 0.2s ease;
 }
 
-/* underline, hidden by default (scaled to 0 width).
-   It sits just below the text and doesn't change the navbar height */
+/* underline, hidden by default (scaled to 0 width) */
 .items a::after {
   content: "";
   position: absolute;
@@ -83,8 +82,7 @@
 }
 
 /* keyboard users */
-.items a:focus-visible,
-.items button:focus-visible {
+.items a:focus-visible {
   outline: 2px solid white;
   outline-offset: 4px;
 }
@@ -96,28 +94,4 @@
 
 .app__title a::after {
   display: none;
-}
-
-/* language flag button */
-.flag__wrapper {
-  display: flex;
-  align-items: center;
-}
-
-.items button {
-  background: none;
-  border: none;
-  padding: 0;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-}
-
-.items button img {
-  width: 25px;
-  transition: transform 0.2s ease;
-}
-
-.items button:hover img {
-  transform: scale(1.12);
 }

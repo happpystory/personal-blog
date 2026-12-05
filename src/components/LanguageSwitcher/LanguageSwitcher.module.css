@@ -1,0 +1,83 @@
+.switcher {
+  position: relative;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.trigger img {
+  width: 25px;
+  display: block;
+}
+
+.arrow {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: transform 0.2s ease;
+}
+
+.trigger[aria-expanded="true"] .arrow {
+  transform: rotate(180deg);
+}
+
+.trigger:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
+/* dropdown: floats below the button, doesn't change the navbar height */
+.menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 10;
+  min-width: 150px;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  background: none;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.menu button:hover {
+  background: var(--bg);
+}
+
+.menu button[aria-current="true"] {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.menu button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.menu img {
+  width: 25px;
+  display: block;
+}

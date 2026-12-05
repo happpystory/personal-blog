@@ -63,18 +63,18 @@ i18n.use(initReactI18next).init({
           sourceCode: "Source code",
         },
         thoughtsPage: {
-        readMore: "Read more",
-        back: "Back to all thoughts",
-        notFound: "This post could not be found.",
-        empty: "No posts in this category yet.",
-        categories: {
-          all: "All",
-          work: "Work",
-          it: "IT",
-          news: "News",
-          travel: "Travel",
+          readMore: "Read more",
+          back: "Back to all thoughts",
+          notFound: "This post could not be found.",
+          empty: "No posts in this category yet.",
+          categories: {
+            all: "All",
+            work: "Work",
+            it: "IT",
+            news: "News",
+            travel: "Travel",
+          },
         },
-      },
       },
     },
 
@@ -126,10 +126,10 @@ i18n.use(initReactI18next).init({
           stackTools: "ツール",
         },
         contactPage: {
-        intro: "お気軽にご連絡ください。お待ちしています。",
-        email: "メール",
-        linkedin: "LinkedIn",
-        github: "GitHub",
+          intro: "お気軽にご連絡ください。お待ちしています。",
+          email: "メール",
+          linkedin: "LinkedIn",
+          github: "GitHub",
         },
         projectsPage: {
           featured: "注目のプロジェクト",
@@ -138,18 +138,56 @@ i18n.use(initReactI18next).init({
           sourceCode: "ソースコード",
         },
         thoughtsPage: {
-        readMore: "続きを読む",
-        back: "一覧に戻る",
-        notFound: "記事が見つかりませんでした。",
-        empty: "このカテゴリーの記事はまだありません。",
-        categories: {
-          all: "すべて",
-          work: "仕事",
-          it: "IT",
-          news: "ニュース",
-          travel: "旅行",
+          readMore: "続きを読む",
+          back: "一覧に戻る",
+          notFound: "記事が見つかりませんでした。",
+          empty: "このカテゴリーの記事はまだありません。",
+          categories: {
+            all: "すべて",
+            work: "仕事",
+            it: "IT",
+            news: "ニュース",
+            travel: "旅行",
+          },
         },
       },
+    },
+    zh: {
+      translation: {
+        welcome: "欢迎",
+        about: "关于我",
+        projects: "我的项目",
+        thoughts: "我的想法",
+        contact: "联系我",
+
+        contactPage: {
+          intro:
+            "想聊聊项目、工作机会，或者只是打个招呼？欢迎随时联系我，期待收到你的消息。",
+          email: "电子邮件",
+          linkedin: "LinkedIn",
+          github: "GitHub",
+        },
+
+        projectsPage: {
+          featured: "精选项目",
+          visitSite: "访问网站",
+          liveDemo: "在线演示",
+          sourceCode: "源代码",
+        },
+
+        thoughtsPage: {
+          readMore: "阅读更多",
+          back: "返回全部文章",
+          notFound: "找不到这篇文章。",
+          empty: "该分类下暂无文章。",
+          categories: {
+            all: "全部",
+            work: "工作",
+            it: "IT",
+            news: "新闻",
+            travel: "旅行",
+          },
+        },
       },
     },
   },
