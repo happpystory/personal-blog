@@ -202,7 +202,7 @@ i18n.use(initReactI18next).init({
 
         contactPage: {
           intro:
-            "想聊聊项目、工作机会，或者只是打个招呼？欢迎随时联系我，期待收到你的消息。",
+            "欢迎随时联系我，期待收到你的消息。",
           email: "电子邮件",
           linkedin: "LinkedIn",
           github: "GitHub",
