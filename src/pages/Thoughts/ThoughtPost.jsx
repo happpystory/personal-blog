@@ -1,7 +1,8 @@
 import { Link, useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import ReactMarkdown from "react-markdown";
 import styles from "./Thoughts.module.css";
-import { thoughts } from "../../data/thoughts";
+import { getPost } from "../../utils/posts";
 import { formatDate } from "../../utils/formatDate";
 
 const ThoughtPost = () => {
@@ -9,7 +10,7 @@ const ThoughtPost = () => {
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
 
-  const post = thoughts.find((p) => p.slug === slug);
+  const post = getPost(slug, lang);
 
   if (!post) {
     return (
@@ -22,6 +23,31 @@ const ThoughtPost = () => {
     );
   }
 
+  // how markdown elements are rendered
+  const components = {
+    // ![alt](lake.jpg) → /personal-blog/posts/<slug>/lake.jpg
+    img: ({ src, alt }) => {
+      const isRelative = !/^(https?:)?\/\//.test(src) && !src.startsWith("/");
+      const fullSrc = isRelative
+        ? `${import.meta.env.BASE_URL}posts/${slug}/${src}`
+        : src;
+      return <img src={fullSrc} alt={alt} loading="lazy" />;
+    },
+    // external links open in a new tab
+    a: ({ href, children }) => {
+      const isExternal = /^https?:\/\//.test(href);
+      return (
+        <a
+          href={href}
+          target={isExternal ? "_blank" : undefined}
+          rel={isExternal ? "noopener noreferrer" : undefined}
+        >
+          {children}
+        </a>
+      );
+    },
+  };
+
   return (
     <div className={styles.container}>
       <article className={styles.post}>
@@ -31,10 +57,11 @@ const ThoughtPost = () => {
           </span>
           <span>{formatDate(post.date, lang)}</span>
         </div>
-        <h2>{post.title[lang]}</h2>
-        {post.content[lang].map((paragraph, index) => (
-          <p key={index}>{paragraph}</p>
-        ))}
+        <h2>{post.title}</h2>
+
+        <div className={styles.content}>
+          <ReactMarkdown components={components}>{post.body}</ReactMarkdown>
+        </div>
       </article>
 
       <Link to="/thoughts" className={styles.readMore}>

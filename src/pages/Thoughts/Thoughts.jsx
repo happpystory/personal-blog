@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import styles from "./Thoughts.module.css";
-import { thoughts, categories } from "../../data/thoughts";
+import { getPosts, categories } from "../../utils/posts";
 import { formatDate } from "../../utils/formatDate";
 
 const Thoughts = () => {
@@ -10,9 +10,9 @@ const Thoughts = () => {
   const lang = i18n.language;
   const [category, setCategory] = useState("all");
 
-  const posts = thoughts
-    .filter((post) => category === "all" || post.category === category)
-    .sort((a, b) => new Date(b.date) - new Date(a.date));
+  const posts = getPosts(lang).filter(
+    (post) => category === "all" || post.category === category
+  );
 
   return (
     <div className={styles.container}>
@@ -39,9 +39,9 @@ const Thoughts = () => {
             <span>{formatDate(post.date, lang)}</span>
           </div>
           <h2>
-            <Link to={`/thoughts/${post.slug}`}>{post.title[lang]}</Link>
+            <Link to={`/thoughts/${post.slug}`}>{post.title}</Link>
           </h2>
-          <p>{post.excerpt[lang]}</p>
+          <p>{post.excerpt}</p>
           <Link to={`/thoughts/${post.slug}`} className={styles.readMore}>
             {t("thoughtsPage.readMore")} →
           </Link>

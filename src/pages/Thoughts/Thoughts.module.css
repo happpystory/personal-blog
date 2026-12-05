@@ -87,3 +87,69 @@
 .readMore:hover {
   text-decoration: underline;
 }
+
+.content h2,
+.content h3 {
+  font-family: Georgia, "Noto Serif JP", serif;
+  font-weight: normal;
+  margin: 32px 0 12px;
+}
+
+.content h2 {
+  font-size: 22px;
+}
+
+.content h3 {
+  font-size: 18px;
+}
+
+.content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px auto;
+  border-radius: 6px;
+}
+
+.content a {
+  color: var(--accent);
+}
+
+.content ul,
+.content ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.content li {
+  margin-bottom: 6px;
+}
+
+.content blockquote {
+  margin: 20px 0;
+  padding: 4px 16px;
+  border-left: 3px solid var(--accent);
+  color: var(--text-muted);
+}
+
+.content code {
+  font-size: 0.9em;
+  padding: 2px 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.content pre {
+  overflow-x: auto;
+  padding: 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.content pre code {
+  padding: 0;
+  border: none;
+  background: none;
+}
