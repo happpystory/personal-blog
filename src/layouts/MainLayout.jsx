@@ -15,7 +15,8 @@ function MainLayout() {
   const location = useLocation();
   const { t } = useTranslation();
 
-  const key = pageTitles[location.pathname];
+  const basePath = "/" + location.pathname.split("/")[1];
+  const key = pageTitles[basePath];
   const title = key ? t(key) : "";
 
   return (
