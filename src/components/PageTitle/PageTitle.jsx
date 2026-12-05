@@ -4,9 +4,8 @@ import styles from './PageTitle.module.css';
 const PageTitle = ({ title }) => {
   return (
     <div className={styles.container}>
-      <div className={styles.circle}>
-        <h1>{title}</h1>
-      </div>
+      <h1 className={styles.title}>{title}</h1>
+      <div className={styles.line}></div>
     </div>
   );
 };

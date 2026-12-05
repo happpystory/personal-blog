@@ -1,6 +1,21 @@
-body { 
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Source Sans 3";
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --text: #222222;
+  --text-muted: #666666;
+  --border: #e5e1da;
+  --accent: #b5543a;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Source Sans 3", "Noto Sans JP", sans-serif;
+  line-height: 1.6;
 }

@@ -1,10 +1,18 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import styles from "./Navbar.module.css";
-
-import ukFlag from "../../assets/images/uk-flag.png";
-import jpFlag from "../../assets/images/jp-flag.png";
+import { useTranslation } from "react-i18next";
+import ukFlag from "../../assets/images/flag-uk.svg";
+import jpFlag from "../../assets/images/flag-jp.svg";
 
 const Navbar = () => {
+  const { t, i18n } = useTranslation();
+  const linkClass = ({ isActive }) => (isActive ? styles.active : "");
+  const isEnglish = i18n.language === "en";
+
+  const toggleLanguage = () => {
+    i18n.changeLanguage(isEnglish ? "jp" : "en");
+  };
+
   return (
     <nav className={styles.navbar}>
       <div className={styles.items}>
@@ -13,19 +21,21 @@ const Navbar = () => {
         </div>
         <div className={styles.left__items}>
           <div className={styles.content__links}>
-            <Link to="/about">About me</Link>
-            <Link to="/projects">My projects</Link>
-            <Link to="/thoughts">My thoughts</Link>
-            <Link to="/contact">Contact</Link>
+            <NavLink to="/about" className={linkClass}>{t("about")}</NavLink>
+            <NavLink to="/projects" className={linkClass}>{t("projects")}</NavLink>
+            <NavLink to="/thoughts" className={linkClass}>{t("thoughts")}</NavLink>
+            <NavLink to="/contact" className={linkClass}>{t("contact")}</NavLink>
           </div>
 
           <div className={styles.flag__wrapper}>
-            <button aria-label="English">
-              <img src={ukFlag} alt="English" />
-            </button>
-
-            <button aria-label="Japanese">
-              <img src={jpFlag} alt="Japanese" />
+            <button
+              onClick={toggleLanguage}
+              aria-label={isEnglish ? "Switch to Japanese" : "Switch to English"}
+            >
+              <img
+                src={isEnglish ? jpFlag : ukFlag}
+                alt={isEnglish ? "Japanese" : "English"}
+              />
             </button>
           </div>
         </div>

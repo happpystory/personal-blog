@@ -1,21 +1,22 @@
-
 import { Outlet, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import Navbar from '../components/Navbar/Navbar';
 import PageTitle from '../components/PageTitle/PageTitle';
 
-
 const pageTitles = {
-  '/': 'Welcome',
-  '/about': 'About me',
-  '/projects': 'My projects',
-  '/thoughts': 'My thoughts',
-  '/contact': 'Contact',
+  '/': 'welcome',
+  '/about': 'about',
+  '/projects': 'projects',
+  '/thoughts': 'thoughts',
+  '/contact': 'contact',
 };
 
 function MainLayout() {
   const location = useLocation();
+  const { t } = useTranslation();
 
-  const title = pageTitles[location.pathname] || '@Tisho';
+  const key = pageTitles[location.pathname];
+  const title = key ? t(key) : "";
 
   return (
     <>
