@@ -47,7 +47,7 @@ const About = () => {
 
           <h2>A dream that almost came true</h2>
           <p>
-            A few months later, I was hired by an Austrian company as a fully
+            A few months later, I was hired by an Australian company as a fully
             remote React developer, exactly the position I had been working
             towards. But the day after I sent back my signed contract, the war
             in Ukraine began, and the company had to cancel my employment.
