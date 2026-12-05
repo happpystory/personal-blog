@@ -50,6 +50,12 @@ i18n.use(initReactI18next).init({
           stackBackend: "Backend & Data",
           stackTools: "Tools",
         },
+        contactPage: {
+        intro: "Feel free to reach out. I’d love to hear from you.",
+        email: "Email",
+        linkedin: "LinkedIn",
+        github: "GitHub",
+      },
       },
     },
 
@@ -100,6 +106,12 @@ i18n.use(initReactI18next).init({
           stackBackend: "バックエンド & データ",
           stackTools: "ツール",
         },
+        contactPage: {
+        intro: "お気軽にご連絡ください。お待ちしています。",
+        email: "メール",
+        linkedin: "LinkedIn",
+        github: "GitHub",
+      },
       },
     },
   },
