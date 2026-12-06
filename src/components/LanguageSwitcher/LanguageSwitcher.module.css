@@ -22,7 +22,7 @@
   outline-offset: 4px;
 }
 
-/* dropdown: floats below the button, doesn't change the navbar height */
+
 .menu {
   position: absolute;
   right: 0;

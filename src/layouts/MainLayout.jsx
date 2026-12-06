@@ -4,7 +4,6 @@ import Navbar from '../components/Navbar/Navbar';
 import PageTitle from '../components/PageTitle/PageTitle';
 
 const pageTitles = {
-  '/': 'welcome',
   '/about': 'about',
   '/projects': 'projects',
   '/thoughts': 'thoughts',

@@ -3,7 +3,7 @@ import { initReactI18next } from "react-i18next";
 
 i18n.use(initReactI18next).init({
   resources: {
-    // ───────────────────────────── English ─────────────────────────────
+    // English
     en: {
       translation: {
         welcome: "Welcome",
@@ -90,7 +90,7 @@ i18n.use(initReactI18next).init({
       },
     },
 
-    // ───────────────────────────── German ─────────────────────────────
+    // German
     de: {
       translation: {
         welcome: "Willkommen",
@@ -177,7 +177,7 @@ i18n.use(initReactI18next).init({
       },
     },
 
-    // ───────────────────────────── Japanese ─────────────────────────────
+    // Japanese
     jp: {
       translation: {
         welcome: "ようこそ",
@@ -264,7 +264,7 @@ i18n.use(initReactI18next).init({
       },
     },
 
-    // ───────────────────────────── Chinese ─────────────────────────────
+    // Chinese
     zh: {
       translation: {
         welcome: "欢迎",
@@ -325,8 +325,7 @@ i18n.use(initReactI18next).init({
         },
 
         contactPage: {
-          intro:
-            "欢迎随时联系我，期待收到你的消息。",
+          intro: "欢迎随时联系我，期待收到你的消息。",
           email: "电子邮件",
           linkedin: "LinkedIn",
           github: "GitHub",

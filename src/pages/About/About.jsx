@@ -21,8 +21,6 @@ const techStack = [
   },
 ];
 
-// level: fixed text that is the same in every language (like "JLPT N2")
-// levelKey: a translated text from i18n.js
 const spokenLanguages = [
   { nameKey: "aboutPage.langBulgarian", levelKey: "aboutPage.levelNative" },
   { nameKey: "aboutPage.langEnglish", levelKey: "aboutPage.levelFluent" },

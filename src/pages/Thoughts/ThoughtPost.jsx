@@ -23,7 +23,6 @@ const ThoughtPost = () => {
     );
   }
 
-  // how markdown elements are rendered
   const components = {
     // ![alt](lake.jpg) → /personal-blog/posts/<slug>/lake.jpg
     img: ({ src, alt }) => {
@@ -33,7 +32,6 @@ const ThoughtPost = () => {
         : src;
       return <img src={fullSrc} alt={alt} loading="lazy" />;
     },
-    // external links open in a new tab
     a: ({ href, children }) => {
       const isExternal = /^https?:\/\//.test(href);
       return (

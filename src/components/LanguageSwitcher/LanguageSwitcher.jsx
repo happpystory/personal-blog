@@ -6,7 +6,6 @@ import jpFlag from "../../assets/images/flag-jp.svg";
 import cnFlag from "../../assets/images/flag-cn.svg";
 import deFlag from "../../assets/images/flag-de.svg";
 
-// To add a language: add its flag file, add one line here, add its texts in i18n.js
 const languages = [
   { code: "en", name: "English", flag: ukFlag, htmlLang: "en" },
   { code: "de", name: "Deutsch", flag: deFlag, htmlLang: "de" },
@@ -22,7 +21,6 @@ const LanguageSwitcher = () => {
   const current =
     languages.find((lang) => lang.code === i18n.language) ?? languages[0];
 
-  // close the menu on outside click or Escape
   useEffect(() => {
     const handleClick = (e) => {
       if (ref.current && !ref.current.contains(e.target)) setOpen(false);
@@ -38,7 +36,6 @@ const LanguageSwitcher = () => {
     };
   }, []);
 
-  // tell the browser the page language (helps it pick the right Japanese/Chinese glyphs)
   useEffect(() => {
     document.documentElement.lang = current.htmlLang;
   }, [current.htmlLang]);

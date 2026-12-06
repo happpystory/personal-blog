@@ -13,7 +13,6 @@ const Navbar = () => {
 
   const closeMenu = () => setMenuOpen(false);
 
-  // close the mobile menu on outside click or Escape
   useEffect(() => {
     if (!menuOpen) return;
 

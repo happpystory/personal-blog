@@ -11,12 +11,12 @@
 
 .contentWrapper {
   display: flex;
-  align-items: flex-start; /* image keeps its size, doesn't stretch */
+  align-items: flex-start; 
   gap: 30px;
 }
 
 .imgWrapper {
-  flex-shrink: 0; /* image never gets squeezed by the text */
+  flex-shrink: 0;
 }
 
 .imgWrapper img {
@@ -26,7 +26,7 @@
 }
 
 .textWrapper {
-  flex: 1; /* text takes all the remaining space */
+  flex: 1;
 }
 
 .stackGroup {
@@ -57,7 +57,6 @@
   background: var(--bg);
 }
 
-/* phones: stack image on top, text below */
 @media (max-width: 600px) {
   .contentWrapper {
     flex-direction: column;

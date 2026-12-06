@@ -27,7 +27,6 @@
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 
-/* featured project spans the full row */
 .featured {
   grid-column: 1 / -1;
   border-color: var(--accent);
@@ -73,7 +72,7 @@
 }
 
 .links {
-  margin-top: auto; /* pushes links to the bottom of the card */
+  margin-top: auto;
   display: flex;
   gap: 16px;
 }

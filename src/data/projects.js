@@ -38,7 +38,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog2",
     title: {
       en: "Personal website",
       de: "Persönliche Website",
@@ -58,7 +58,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog3",
     title: {
       en: "Personal website",
       de: "Persönliche Website",
@@ -78,7 +78,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog4",
     title: {
       en: "Personal website",
       de: "Persönliche Website",
@@ -98,7 +98,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog5",
     title: {
       en: "Personal website",
       de: "Persönliche Website",
@@ -118,7 +118,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog6",
     title: {
       en: "Personal website",
       de: "Persönliche Website",
@@ -138,7 +138,7 @@ export const projects = [
     ],
   },
   {
-    id: "personal-blog",
+    id: "personal-blog7",
     title: {
       en: "Personal website",
       de: "Persönliche Website",

@@ -1,5 +1,5 @@
 .navbar {
-  position: relative; /* the mobile menu panel is positioned against this */
+  position: relative; 
   height: auto;
   padding: 2px 10px;
   box-sizing: border-box;
@@ -34,7 +34,6 @@
   gap: 20px;
 }
 
-/* nav links */
 .items a {
   position: relative;
   font-size: 16px;
@@ -44,7 +43,6 @@
   transition: color 0.2s ease;
 }
 
-/* underline, hidden by default (scaled to 0 width) */
 .items a::after {
   content: "";
   position: absolute;
@@ -58,7 +56,6 @@
   transition: transform 0.25s ease;
 }
 
-/* hover: brighter text + underline slides in */
 .items a:hover {
   color: white;
 }
@@ -67,7 +64,6 @@
   transform: scaleX(1);
 }
 
-/* current page: white text + underline stays */
 .items a.active {
   color: white;
   font-weight: 600;
@@ -77,18 +73,15 @@
   transform: scaleX(1);
 }
 
-/* click feedback */
 .items a:active {
   opacity: 0.7;
 }
 
-/* keyboard users */
 .items a:focus-visible {
   outline: 2px solid white;
   outline-offset: 4px;
 }
 
-/* the @Tisho logo link: no underline effect, always white */
 .app__title a {
   color: white;
 }
@@ -97,7 +90,6 @@
   display: none;
 }
 
-/* hamburger button: hidden on desktop */
 .menuButton {
   display: none;
   align-items: center;
@@ -113,7 +105,7 @@
   outline-offset: 4px;
 }
 
-/* ───────────── mobile ───────────── */
+
 @media (max-width: 700px) {
   .left__items {
     gap: 14px;
@@ -123,7 +115,6 @@
     display: flex;
   }
 
-  /* the links become a panel under the navbar, closed by default */
   .content__links {
     display: none;
     position: absolute;
@@ -153,7 +144,6 @@
     border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 
-  /* no sliding underline on mobile, the active page is shown by bold white text */
   .items a::after {
     display: none;
   }
