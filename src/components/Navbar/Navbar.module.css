@@ -1,4 +1,5 @@
 .navbar {
+  position: relative; /* the mobile menu panel is positioned against this */
   height: auto;
   padding: 2px 10px;
   box-sizing: border-box;
@@ -94,4 +95,66 @@
 
 .app__title a::after {
   display: none;
+}
+
+/* hamburger button: hidden on desktop */
+.menuButton {
+  display: none;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  color: white;
+  cursor: pointer;
+}
+
+.menuButton:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
+/* ───────────── mobile ───────────── */
+@media (max-width: 700px) {
+  .left__items {
+    gap: 14px;
+  }
+
+  .menuButton {
+    display: flex;
+  }
+
+  /* the links become a panel under the navbar, closed by default */
+  .content__links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 4px 10px 8px;
+    background-color: #445967;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .content__links.open {
+    display: flex;
+  }
+
+  .content__links a {
+    padding: 12px 4px;
+    font-size: 17px;
+  }
+
+  .content__links a + a {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  /* no sliding underline on mobile, the active page is shown by bold white text */
+  .items a::after {
+    display: none;
+  }
 }

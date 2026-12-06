@@ -11,6 +11,7 @@ i18n.use(initReactI18next).init({
         projects: "My projects",
         thoughts: "My thoughts",
         contact: "Contact",
+        menu: "Menu",
 
         aboutPage: {
           greeting: "Hi, I’m Tisho",
@@ -97,6 +98,7 @@ i18n.use(initReactI18next).init({
         projects: "Meine Projekte",
         thoughts: "Meine Gedanken",
         contact: "Kontakt",
+        menu: "Menü",
 
         aboutPage: {
           greeting: "Hallo, ich bin Tisho",
@@ -183,6 +185,7 @@ i18n.use(initReactI18next).init({
         projects: "私のプロジェクト",
         thoughts: "私の考え",
         contact: "お問い合わせ",
+        menu: "メニュー",
 
         aboutPage: {
           greeting: "こんにちは、Tishoです",
@@ -269,6 +272,7 @@ i18n.use(initReactI18next).init({
         projects: "我的项目",
         thoughts: "我的想法",
         contact: "联系我",
+        menu: "菜单",
 
         aboutPage: {
           greeting: "你好，我是 Tisho",
