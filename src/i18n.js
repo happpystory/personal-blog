@@ -3,6 +3,7 @@ import { initReactI18next } from "react-i18next";
 
 i18n.use(initReactI18next).init({
   resources: {
+    // ───────────────────────────── English ─────────────────────────────
     en: {
       translation: {
         welcome: "Welcome",
@@ -14,7 +15,7 @@ i18n.use(initReactI18next).init({
         aboutPage: {
           greeting: "Hi, I’m Tisho",
           intro:
-            "My name is Tihomir Yanchev, but everyone calls me Tisho. I’m a frontend developer living in Klagenfurt, Austria, and this is the story of how I got here.",
+            "My name is Tihomir Yanchev, but everyone calls me Tisho. I was born in Bulgaria, and today I’m a frontend developer living in Klagenfurt, Austria. This is the story of how I got here.",
 
           startedTitle: "How it started",
           started:
@@ -49,6 +50,16 @@ i18n.use(initReactI18next).init({
           stackStyling: "Styling & UI",
           stackBackend: "Backend & Data",
           stackTools: "Tools",
+
+          langTitle: "Languages",
+          langBulgarian: "Bulgarian",
+          langEnglish: "English",
+          langJapanese: "Japanese",
+          langGerman: "German",
+          langChinese: "Chinese",
+          levelNative: "Native",
+          levelFluent: "Fluent",
+          levelBasic: "Basic",
         },
         contactPage: {
           intro: "Feel free to reach out. I’d love to hear from you.",
@@ -78,6 +89,93 @@ i18n.use(initReactI18next).init({
       },
     },
 
+    // ───────────────────────────── German ─────────────────────────────
+    de: {
+      translation: {
+        welcome: "Willkommen",
+        about: "Über mich",
+        projects: "Meine Projekte",
+        thoughts: "Meine Gedanken",
+        contact: "Kontakt",
+
+        aboutPage: {
+          greeting: "Hallo, ich bin Tisho",
+          intro:
+            "Mein Name ist Tihomir Yanchev, aber alle nennen mich Tisho. Ich wurde in Bulgarien geboren und lebe heute als Frontend-Entwickler in Klagenfurt, Österreich. Dies ist die Geschichte, wie ich hierhergekommen bin.",
+
+          startedTitle: "Wie alles begann",
+          started:
+            "Meine erste Zeile HTML habe ich im Juli 2020 geschrieben, im Oktober desselben Jahres kam CSS dazu, und im Februar 2021 habe ich mit JavaScript begonnen. Für reines JavaScript gab es nicht viele Stellen, also habe ich beschlossen, ein Framework zu lernen. 2022 habe ich React entdeckt und mich sofort in es verliebt. Von diesem Moment an war es mein Traum, React-Entwickler zu werden.",
+
+          dreamTitle: "Ein Traum, der fast wahr wurde",
+          dream:
+            "Einige Monate später wurde ich von einem australischen Unternehmen als vollständig remote arbeitender React-Entwickler eingestellt, genau die Position, auf die ich hingearbeitet hatte. Doch am Tag, nachdem ich den unterschriebenen Vertrag zurückgeschickt hatte, begann der Krieg in der Ukraine, und das Unternehmen musste die Anstellung wieder zurückziehen.",
+
+          applicationTitle: "Die Bewerbung, die ich fast nicht abgeschickt hätte",
+          application1:
+            "Nach monatelanger Suche bin ich auf eine Jobbörse gestoßen, die ich noch nie gesehen hatte und die nur wenige Anzeigen enthielt. Eine davon war von Infineon und verlangte mehr als 3 Jahre Erfahrung. Ich hatte null. Trotzdem habe ich auf „Bewerben“ geklickt, aber am Ende musste ich mich registrieren, es war spät, und so habe ich den Browser geschlossen und bin schlafen gegangen. Am nächsten Tag kam es mir sinnlos vor, und ich habe die Sache vergessen.",
+          application2:
+            "Wochen später bekam ich eine E-Mail, die mich daran erinnerte, dass meine Bewerbung nicht abgeschlossen war. Mein Cursor schwebte über dem Löschen-Button. Am Ende entschied ich mich, die Bewerbung abzuschließen und abzuschicken.",
+          application3:
+            "Mehr als einen Monat später bekam ich eine Einladung zu einem Vorstellungsgespräch. Ich hatte die ganze Sache vergessen und wusste nicht einmal mehr genau, um welche Firma es ging. Man sagte mir, dass die Stelle in Klagenfurt in Österreich sei und ich dafür umziehen müsste. Ich hatte noch nie von Klagenfurt gehört und hatte nie vor, nach Österreich zu ziehen, aber ich sagte: „Klar.“",
+          application4:
+            "Nach einem zweiten Gespräch mit der Personalabteilung hieß es warten. Fast einen Monat später klingelte an einem ganz normalen Nachmittag mein Telefon, mit einer österreichischen Nummer. Ich wusste sofort, wer dran war. Die ersten Worte, die ich hörte, waren: „Tisho, ich habe gute Nachrichten für dich!“",
+          application5:
+            "So bin ich in Klagenfurt gelandet, wo ich für Infineon Technologies arbeite, inzwischen seit viereinhalb Jahren.",
+
+          todayTitle: "Was ich heute mache",
+          today1:
+            "Meine Jobbezeichnung ist Web Frontend Developer, aber meine Rolle ist weit darüber hinausgewachsen. Als ich anfing, war ich für die Unterstützung und Weiterentwicklung des neu gegründeten Digital Design Systems des Unternehmens zuständig. Innerhalb von vier Jahren wurde es für alle internen und externen Anwendungen verpflichtend und wird heute von hunderten Teams genutzt. Nebenbei bin ich zu einer Art inoffiziellem Teamleiter geworden: Ich betreue neue Teammitglieder und bin die Schnittstelle zwischen Design, Entwicklung und Kunden.",
+          today2:
+            "Außerdem war ich Teil mehrerer interdisziplinärer Teams, habe Full-Stack-Anwendungen unterstützt und die neue, zentralisierte Startseiten-App des Design Systems von Grund auf entworfen und entwickelt.",
+          today3:
+            "Ich habe fundierte Erfahrung in der Frontend-Entwicklung, mit Web Components, Stencil.js und Git gesammelt, aber meine Leidenschaft für React ist weiterhin lebendig. In meiner Freizeit baue ich zu Hause immer noch React-Anwendungen, und diese Website ist eine davon.",
+
+          stackTitle: "Tech-Stack",
+          stackCore: "Kerntechnologien",
+          stackStyling: "Styling & UI",
+          stackBackend: "Backend & Daten",
+          stackTools: "Tools",
+
+          langTitle: "Sprachen",
+          langBulgarian: "Bulgarisch",
+          langEnglish: "Englisch",
+          langJapanese: "Japanisch",
+          langGerman: "Deutsch",
+          langChinese: "Chinesisch",
+          levelNative: "Muttersprache",
+          levelFluent: "Fließend",
+          levelBasic: "Grundkenntnisse",
+        },
+        contactPage: {
+          intro: "Ich freue mich, von dir zu hören.",
+          email: "E-Mail",
+          linkedin: "LinkedIn",
+          github: "GitHub",
+        },
+        projectsPage: {
+          featured: "Highlight",
+          visitSite: "Website besuchen",
+          liveDemo: "Live-Demo",
+          sourceCode: "Quellcode",
+        },
+        thoughtsPage: {
+          readMore: "Weiterlesen",
+          back: "Zurück zu allen Gedanken",
+          notFound: "Dieser Beitrag wurde nicht gefunden.",
+          empty: "In dieser Kategorie gibt es noch keine Beiträge.",
+          categories: {
+            all: "Alle",
+            work: "Arbeit",
+            it: "IT",
+            news: "Nachrichten",
+            travel: "Reisen",
+          },
+        },
+      },
+    },
+
+    // ───────────────────────────── Japanese ─────────────────────────────
     jp: {
       translation: {
         welcome: "ようこそ",
@@ -89,7 +187,7 @@ i18n.use(initReactI18next).init({
         aboutPage: {
           greeting: "こんにちは、Tishoです",
           intro:
-            "私の名前はTihomir Yanchevですが、みんなからはTishoと呼ばれています。オーストリアのクラーゲンフルトに住んでいるフロントエンドデベロッパーです。ここでは、私がどのようにしてここにたどり着いたのかをお話しします。",
+            "私の名前はTihomir Yanchevですが、みんなからはTishoと呼ばれています。ブルガリアで生まれ、現在はオーストリアのクラーゲンフルトに住むフロントエンドデベロッパーです。ここでは、私がどのようにしてここにたどり着いたのかをお話しします。",
 
           startedTitle: "始まり",
           started:
@@ -124,6 +222,16 @@ i18n.use(initReactI18next).init({
           stackStyling: "スタイリング & UI",
           stackBackend: "バックエンド & データ",
           stackTools: "ツール",
+
+          langTitle: "言語",
+          langBulgarian: "ブルガリア語",
+          langEnglish: "英語",
+          langJapanese: "日本語",
+          langGerman: "ドイツ語",
+          langChinese: "中国語",
+          levelNative: "母語",
+          levelFluent: "流暢",
+          levelBasic: "基礎レベル",
         },
         contactPage: {
           intro: "お気軽にご連絡ください。お待ちしています。",
@@ -152,6 +260,8 @@ i18n.use(initReactI18next).init({
         },
       },
     },
+
+    // ───────────────────────────── Chinese ─────────────────────────────
     zh: {
       translation: {
         welcome: "欢迎",
@@ -163,7 +273,7 @@ i18n.use(initReactI18next).init({
         aboutPage: {
           greeting: "你好，我是 Tisho",
           intro:
-            "我叫 Tihomir Yanchev，不过大家都叫我 Tisho。我是一名前端开发者，住在奥地利的克拉根福。下面是我一路走到这里的故事。",
+            "我叫 Tihomir Yanchev，不过大家都叫我 Tisho。我出生在保加利亚，现在是一名住在奥地利克拉根福的前端开发者。下面是我一路走到这里的故事。",
 
           startedTitle: "一切的开始",
           started:
@@ -198,11 +308,21 @@ i18n.use(initReactI18next).init({
           stackStyling: "样式与界面",
           stackBackend: "后端与数据",
           stackTools: "工具",
+
+          langTitle: "语言",
+          langBulgarian: "保加利亚语",
+          langEnglish: "英语",
+          langJapanese: "日语",
+          langGerman: "德语",
+          langChinese: "中文",
+          levelNative: "母语",
+          levelFluent: "流利",
+          levelBasic: "基础",
         },
 
         contactPage: {
           intro:
-            "欢迎随时联系我，期待收到你的消息。",
+            "想聊聊项目、工作机会，或者只是打个招呼？欢迎随时联系我，期待收到你的消息。",
           email: "电子邮件",
           linkedin: "LinkedIn",
           github: "GitHub",

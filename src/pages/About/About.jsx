@@ -21,6 +21,16 @@ const techStack = [
   },
 ];
 
+// level: fixed text that is the same in every language (like "JLPT N2")
+// levelKey: a translated text from i18n.js
+const spokenLanguages = [
+  { nameKey: "aboutPage.langBulgarian", levelKey: "aboutPage.levelNative" },
+  { nameKey: "aboutPage.langEnglish", levelKey: "aboutPage.levelFluent" },
+  { nameKey: "aboutPage.langJapanese", level: "JLPT N2" },
+  { nameKey: "aboutPage.langGerman", level: "A2" },
+  { nameKey: "aboutPage.langChinese", levelKey: "aboutPage.levelBasic" },
+];
+
 const About = () => {
   const { t } = useTranslation();
 
@@ -64,6 +74,15 @@ const About = () => {
               </ul>
             </div>
           ))}
+
+          <h2>{t("aboutPage.langTitle")}</h2>
+          <ul className={styles.tags}>
+            {spokenLanguages.map((lang) => (
+              <li key={lang.nameKey}>
+                {t(lang.nameKey)} · {lang.levelKey ? t(lang.levelKey) : lang.level}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </div>

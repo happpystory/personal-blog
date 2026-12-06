@@ -4,10 +4,12 @@ import styles from "./LanguageSwitcher.module.css";
 import ukFlag from "../../assets/images/flag-uk.svg";
 import jpFlag from "../../assets/images/flag-jp.svg";
 import cnFlag from "../../assets/images/flag-cn.svg";
+import deFlag from "../../assets/images/flag-de.svg";
 
 // To add a language: add its flag file, add one line here, add its texts in i18n.js
 const languages = [
   { code: "en", name: "English", flag: ukFlag, htmlLang: "en" },
+  { code: "de", name: "Deutsch", flag: deFlag, htmlLang: "de" },
   { code: "jp", name: "日本語", flag: jpFlag, htmlLang: "ja" },
   { code: "zh", name: "中文", flag: cnFlag, htmlLang: "zh-CN" },
 ];
