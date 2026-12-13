@@ -1,6 +1,7 @@
 import styles from "./Projects.module.css";
 import { useTranslation } from "react-i18next";
 import { projects } from "../../data/projects";
+import { techIcons } from "../../data/techIcons";
 
 const Projects = () => {
   const { t, i18n } = useTranslation();
@@ -20,10 +21,24 @@ const Projects = () => {
             <h2>{project.title[lang] ?? project.title.en}</h2>
             <p>{project.description[lang] ?? project.description.en}</p>
 
-            <ul className={styles.tags}>
-              {project.tech.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
+            <ul className={styles.techList}>
+              {project.tech.map((name) => {
+                const tech = techIcons[name];
+                if (!tech) {
+                  return (
+                    <li key={name} className={styles.techText}>
+                      {name}
+                    </li>
+                  );
+                }
+
+                const Icon = tech.icon;
+                return (
+                  <li key={name}>
+                    <Icon size={24} color={tech.color} title={name} />
+                  </li>
+                );
+              })}
             </ul>
 
             <div className={styles.links}>
