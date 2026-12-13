@@ -49,7 +49,7 @@ const Projects = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {t(link.labelKey)} →
+                  {t(link.labelKey)}
                 </a>
               ))}
             </div>
