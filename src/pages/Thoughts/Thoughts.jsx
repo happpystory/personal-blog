@@ -43,7 +43,7 @@ const Thoughts = () => {
           </h2>
           <p>{post.excerpt}</p>
           <Link to={`/thoughts/${post.slug}`} className={styles.readMore}>
-            {t("thoughtsPage.readMore")} →
+            {t("thoughtsPage.readMore")}
           </Link>
         </article>
       ))}

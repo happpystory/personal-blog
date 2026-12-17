@@ -1,8 +1,7 @@
 ---
-title: My trip to Vienna
+title: My thoughts on AI
 date: 2026-12-05
-category: travel
+category: it
 excerpt: One or two sentences for the list page.
 ---
 
-Your post goes here...
